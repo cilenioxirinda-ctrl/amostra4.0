@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092b43">
+  <meta name="description" content="Conheça o Consultório Expresso Dentário e solicite uma avaliação odontológica.">
+  <title>Consultório Expresso Dentário | Cuidado com seu sorriso</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="tooth" viewBox="0 0 48 48"><path d="M24 9c-5-4-13-5-17 1-4 6-1 14 2 20 2 5 3 12 7 12 4 0 3-13 8-13s4 13 8 13 5-7 7-12c3-6 6-14 2-20-4-6-12-5-17-1Z"/><path d="M15 11c3 0 5 1 8 3"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20 4 12C-2 5 7 1 12 8c5-7 14-3 8 4Z"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 4 8 8 11 4-3 8-6 8-11V5Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z"/></symbol>
+    <symbol id="align" viewBox="0 0 24 24"><path d="M3 8c4-3 14-3 18 0v8c-4 3-14 3-18 0Zm4-1v10m5-11v12m5-11v10M3 12h18"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#inicio" aria-label="Consultório Expresso Dentário, início">
+        <span class="brand-mark"><svg><use href="#tooth"/></svg></span>
+        <span class="brand-name"><small>CONSULTÓRIO</small><strong>Expresso Dentário</strong></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menu"><span></span><span></span></button>
+      <nav id="navigation" aria-label="Navegação principal">
+        <a href="#inicio" class="active">Início</a><a href="#tratamentos">Tratamentos</a><a href="#sobre">O consultório</a><a href="#duvidas">Dúvidas</a>
+      </nav>
+      <button class="header-cta" data-book>Agendar consulta <svg><use href="#arrow"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-photo" role="img" aria-label="Retrato ilustrativo de uma pessoa sorrindo"></div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow light"><svg><use href="#spark"/></svg> ODONTOLOGIA COM ACOLHIMENTO</div>
+          <h1>Seu sorriso merece<br>um cuidado <em>especial.</em></h1>
+          <p>Uma atenção próxima e personalizada para cuidar da saúde do seu sorriso em cada etapa.</p>
+          <div class="hero-actions"><button class="primary" data-book>Agendar avaliação <span><svg><use href="#arrow"/></svg></span></button><a class="text-link" href="#tratamentos">Conhecer tratamentos <svg><use href="#arrow"/></svg></a></div>
+        </div>
+      </div>
+      <div class="hero-index" aria-hidden="true"><span></span> CUIDADO EM CADA ETAPA</div>
+    </section>
+    <section class="care-strip" aria-label="Nossa abordagem">
+      <div class="wrap strip-inner">
+        <div><svg><use href="#heart"/></svg><span>Atendimento acolhedor</span></div>
+        <div><svg><use href="#shield"/></svg><span>Cuidado responsável</span></div>
+        <div><svg><use href="#tooth"/></svg><span>Foco na saúde bucal</span></div>
+      </div>
+    </section>
+    <section id="tratamentos" class="treatments section">
+      <div class="wrap">
+        <div class="section-heading"><div><div class="eyebrow"><svg><use href="#spark"/></svg> NOSSAS ÁREAS DE CUIDADO</div><h2>Tratamentos para o seu sorriso</h2></div><p>Conheça as possibilidades e converse com o consultório sobre a melhor avaliação para você.</p></div>
+        <div class="cards">
+          <article class="service-card"><div class="card-image ortho-image"><img src="assets/ortodontia.jpg" alt="Mulher sorrindo com aparelho ortodôntico" loading="lazy"></div><div class="card-body"><span class="card-number">01 / ORTODONTIA</span><h3>Ortodontia</h3><p>Acompanhamento do alinhamento dos dentes e da mordida.</p><button class="card-link" data-service="ortodontia">Saiba mais <svg><use href="#arrow"/></svg></button></div></article>
+          <article class="service-card"><div class="card-image"><img src="assets/prevencao.jpg" alt="Profissional orientando uma paciente sobre cuidados dentários" loading="lazy"></div><div class="card-body"><span class="card-number">02 / PREVENÇÃO</span><h3>Prevenção e limpeza</h3><p>Cuidados de rotina para acompanhar a saúde dos dentes e gengivas.</p><button class="card-link" data-service="prevencao">Saiba mais <svg><use href="#arrow"/></svg></button></div></article>
+          <article class="service-card"><div class="card-image"><img src="assets/estetica-final.jpg" alt="Mulher sorrindo com os dentes à vista" loading="lazy"></div><div class="card-body"><span class="card-number">03 / ESTÉTICA</span><h3>Estética dental</h3><p>Avaliação das possibilidades de cuidado com a aparência do sorriso.</p><button class="card-link" data-service="estetica">Saiba mais <svg><use href="#arrow"/></svg></button></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="sobre" class="about section">
+      <div class="wrap about-grid"><div class="about-image"><img src="assets/consultorio.jpg" alt="Paciente sorrindo durante uma consulta odontológica" loading="lazy"><span>Imagem ilustrativa</span></div>
+        <div class="about-copy"><div class="eyebrow"><svg><use href="#spark"/></svg> O CONSULTÓRIO</div><h2>O cuidado começa<br>com uma boa conversa.</h2><p>No Consultório Expresso Dentário, a proposta é ouvir suas necessidades e orientar cada etapa do cuidado com clareza e respeito.</p><p>Uma avaliação individual é o primeiro passo para definir os próximos cuidados com sua saúde bucal.</p><button class="outline" data-book>Solicitar avaliação <svg><use href="#arrow"/></svg></button></div>
+      </div>
+    </section>
+    <section id="duvidas" class="faq section"><div class="wrap faq-grid"><div><div class="eyebrow"><svg><use href="#spark"/></svg> INFORMAÇÕES</div><h2>Dúvidas frequentes</h2></div><div class="faq-list">
+      <details><summary>Quando a dor de dentes precisa de atenção urgente?</summary><p>Procure um dentista rapidamente se a dor persistir ou vier acompanhada de febre ou inchaço. Se o inchaço dificultar respirar, engolir ou falar, procure atendimento de emergência imediatamente.</p></details>
+      <details><summary>É normal as gengivas sangrarem ao escovar?</summary><p>O sangramento pode indicar inflamação das gengivas ou resultar de escovagem demasiado forte. Use uma escova macia e procure avaliação se o sangramento se repetir.</p></details>
+      <details><summary>Por que os dentes doem ao beber algo frio?</summary><p>A sensibilidade pode ter várias causas, incluindo desgaste do esmalte, cáries ou retração das gengivas. Um dentista pode identificar a causa e orientar o cuidado adequado.</p></details>
+      <details><summary>Quanto tempo demora um tratamento com aparelho?</summary><p>O tempo depende do alinhamento dos dentes, da mordida e da resposta ao tratamento. A avaliação ortodôntica ajuda a estimar a duração e a frequência das revisões.</p></details>
+      <details><summary>O aparelho dentário causa dor?</summary><p>Pode haver desconforto nos primeiros dias após a colocação ou ajuste. Se a dor for intensa ou persistente, ou se o aparelho se partir, contacte o profissional.</p></details>
+      <details><summary>Quantas vezes devo escovar os dentes?</summary><p>Em geral, recomenda-se escovar duas vezes por dia durante cerca de dois minutos com pasta fluoretada e limpar diariamente entre os dentes.</p></details>
+      <p class="faq-sources">Fontes de informação <a href="https://www.mouthhealthy.org/" target="_blank" rel="noopener">American Dental Association</a> e <a href="https://www.nhs.uk/tests-and-treatments/braces/" target="_blank" rel="noopener">NHS</a>. Estas orientações não substituem uma avaliação profissional.</p>
+    </div></div></section>
+    <section class="closing"><div class="wrap closing-inner"><div><div class="eyebrow light">SEU PRÓXIMO PASSO</div><h2>Vamos cuidar do seu sorriso?</h2></div><button class="primary" data-book>Solicitar consulta <span><svg><use href="#arrow"/></svg></span></button></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-mark"><svg><use href="#tooth"/></svg></span><span class="brand-name"><small>CONSULTÓRIO</small><strong>Expresso Dentário</strong></span></a><span>© <span id="year"></span> Consultório Expresso Dentário</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
+  <dialog id="book-dialog"><div class="dialog-content"><button class="close" aria-label="Fechar">×</button><div class="eyebrow">SOLICITAÇÃO DE CONSULTA</div><h2>Prepare sua mensagem</h2><p>Preencha os dados para compartilhar a solicitação com o consultório.</p><form id="booking-form"><label>Seu nome<input name="nome" required autocomplete="name" placeholder="Como podemos chamar você?"></label><label>Assunto<select name="assunto"><option>Avaliação inicial</option><option>Ortodontia</option><option>Prevenção e limpeza</option><option>Estética dental</option><option>Outra dúvida</option></select></label><label>Preferência de horário<select name="horario"><option>Sem preferência</option><option>Manhã</option><option>Tarde</option></select></label><button class="primary" type="submit">Preparar mensagem <span><svg><use href="#arrow"/></svg></span></button></form><div id="message-result" hidden><p>Mensagem pronta. Escolha o contato do consultório ao compartilhar.</p><textarea id="message-text" readonly rows="5"></textarea><div class="result-actions"><button id="share" class="outline">Compartilhar no WhatsApp</button><button id="copy" class="outline">Copiar</button></div><p id="copy-status" role="status"></p></div></div></dialog>
+  <dialog id="service-dialog"><div class="dialog-content"><button class="close" aria-label="Fechar">×</button><div class="eyebrow">ÁREA DE CUIDADO</div><h2 id="service-title"></h2><p id="service-description"></p><button class="primary" id="service-book">Solicitar avaliação <span><svg><use href="#arrow"/></svg></span></button></div></dialog>
+</body>
+</html>
